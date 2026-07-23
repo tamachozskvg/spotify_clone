@@ -1,0 +1,387 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Spotify</title>
+    <link rel="stylesheet" href="css/styles.css">
+
+    <script src="js/scripts.js" defer></script>
+
+    <!-- Icone  -->
+     <link rel="shortcut icon" href="img/spotify-png.png" type="image/x-icon">
+
+    <!-- Fonte -->
+   <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,100;0,300;0,400;0,700;0,900;1,100;1,300;1,400;1,700;1,900&family=Roboto:ital,wght@0,100..900;1,100..900&family=Work+Sans:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
+<!-- Icones -->
+ <script src="https://kit.fontawesome.com/62e29fed3c.js" crossorigin="anonymous"></script>
+</head>
+<body>
+    <!-- NavBar -->
+    <div class="container">
+            <nav>
+                <ul id="navbar">
+                    <li>
+                        <a href="#" ><img src="img/spotify-png.png" alt="Logo Spotify"id="logo-spotify"></a>
+                    </li>
+                    <li>
+                         <a href="#"><img src="img/home-png.png" alt="Home" id="home-png"></a>
+                    </li>
+                    <li>
+                        <div id="search-bar">
+                            <button id="search-btn">
+                                <i class="fa-solid fa-magnifying-glass"></i>
+                            </button> 
+                            <input type="text" id="search-input" placeholder="O que você quer ouvir?" >
+                            <button id="navigate">
+                                <i class="fa-solid fa-layer-group"></i>
+                            </button>
+                        </div>
+                    </li>
+                    <li><a href="#" id="plus">Premium</a></li>
+                    <li><a href="#" id="plus">Suporte</a></li>
+                    <li><a href="#" id="plus">Baixar</a></li>
+                    <li id="space"><i class="fa-solid fa-grip-lines-vertical"></i></li>
+                    <li><a href="#"><i class="fa-regular fa-circle-down"></i> Instalar aplicativo</a></li>
+                    <li><a href="#">Inscrever-se</a></li>
+                    <li><button class="white-btn">Entrar</button></li>
+                </ul>
+            </nav>
+
+        <!-- Conteudo principal -->
+        <main>
+            <!-- Container da esquerda -->
+            <div id="explore-container">
+                <h3>Sua Biblioteca</h3>
+                <button id="create-btn">
+                    <i class="fa-solid fa-plus"></i> Criar
+                </button>
+                <div class="explore-sub-container">
+                    <h4 class="small-title">Crie sua primeira playlist</h4>
+                    <p>É fácil, vamos te ajudar.</p>
+                    <button class="white-btn">Criar playlist</button>
+                </div>
+                <div class="explore-sub-container">
+                    <h4 class="small-title">Que tal seguir um podcast novo?</h4>
+                    <p>Avisaremos você sobre novos episódios.</p>
+                    <button class="white-btn">Explore podcasts</button>
+                </div>
+                <footer>
+                    <ul id="footer-explore-container">
+                        <li><a href="#">Legal</a></li>
+                        <li><a href="#">Segurança e Centro de privacidade</a></li>
+                        <li><a href="#">Política de privacidade</a></li>
+                        <li><a href="#">Cookies</a></li>
+                        <li><a href="#">Sobre anúncios</a></li>
+                        <li><a href="#">Privacidade</a></li>
+                    </ul>
+                    <button id="footer-explore-btn"> <i class="fa-solid fa-globe"></i> Portugês do Brasil</button>
+                </footer>
+            </div>
+
+            <!-- Container da direita/principal -->
+            <div id="content-container">
+                <div class="songs-lists-container">
+                    <a href="#" class="title-lists">Músicas em alta</a>
+                    <a href="#" class="show-all">Mostrar tudo</a>
+                    <ul id="ul-external">
+                        <li id="ul-sub-container">
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/musica-jetski-pedroSampaio.jfif" alt="Jeski"></li>
+                                    <li id="title-song"><a href="#">Jetski</a></li>
+                                    <li id="singer"><a href="#">Pedro Sampaio</a></li>
+                                    <li class="play-btn none"><button>
+                                        <i class="fa-solid fa-play"></i>
+                                    </button></li>
+                                </ul>
+                            </a>
+                        </li>
+                        <li id="ul-sub-container">
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/music-iJustMight-brunoMars.jfif" alt="I just Might"></li>
+                                    <li id="title-song"><a href="#">I Just Might</a></li>
+                                    <li id="singer"><a href="#">Bruno Mars</a></li>
+                                    <li class="play-btn none"><button>
+                                        <i class="fa-solid fa-play"></i>
+                                    </button></li>
+                                </ul>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/musica-consolacao-luisaSonza.jfif" alt="Consolação"></li>
+                                    <li id="title-song"><a href="#">Consolação</a></li>
+                                    <li id="singer"><a href="#">Luísa Sonza, Toquinho</a></li>
+                                </ul>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/musica-gostosin-anitta.jfif" alt="Gostosin"></li>
+                                    <li id="title-song"><a href="#">Gostosin</a></li>
+                                    <li id="singer"><a href="#">Anitta, Felipe Amorin, HITMAKER</a></li>
+                                </ul>
+                            </a>
+                        </li>
+                        <!-- <li>
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/musica-olhoMarrom-luanSantana.jfif" alt="Olho Marrom"></li>
+                                    <li id="title-song"><a href="#">Olho Marrom</a></li>
+                                    <li id="singer"><a href="#">Luan Santana</a></li>
+                                </ul>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/musica-sinaDeOfélia-LuisaSonza.jfif" alt="Sina de ofélia"></li>
+                                    <li id="title-song"><a href="#">Sina de Ofélia</a></li>
+                                    <li id="singer"><a href="#">Luísa Sonza, Dilsinho</a></li>
+                                </ul>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/musica-teAmoSemCulpa-CarolBiazin.jfif" alt="Te Amo Sem Culpa"></li>
+                                    <li id="title-song"><a href="#">Te Amo Sem Culpa</a></li>
+                                    <li id="singer"><a href="#">Carol Biazin</a></li>
+                                </ul>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/musica-theDeadDance-ladyGaga.jfif" alt="The Dead Dance"></li>
+                                    <li id="title-song"><a href="#">The Dead Dance</a></li>
+                                    <li id="singer"><a href="#">Lady Gaga</a></li>
+                                </ul>
+                            </a>
+                        </li> -->
+                    </ul>
+                </div>
+
+                <div class="singers-list-container">
+                    <a href="#" class="title-lists">Artistas populares</a>
+                    <a href="#" class="show-all">Mostrar tudo</a>
+                    <ul id="ul-external">
+                        <li>
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/singer-henriqueEJuliano.jfif" alt="Henrique e Juliano"></li>
+                                    <li id="name-singer"><a href="#">Henrique e Juliano</a></li>
+                                    <li id="artist">Artista</li>
+                                </ul>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/singer-Anitta.jfif" alt="Anitta"></li>
+                                    <li id="name-singer"><a href="#">Anitta</a></li>
+                                    <li id="artist">Artista</li>
+                                </ul>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/singer-brunoMars.jfif" alt="Bruno Mars"></li>
+                                    <li id="name-singer"><a href="#">Bruno Mars</a></li>
+                                    <li id="artist">Artista</li>
+                                </ul>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/singer-carolBiazin.jfif" alt="Carol Biazin"></li>
+                                    <li id="name-singer"><a href="#">Carol Biazin</a></li>
+                                    <li id="artist">Artista</li>
+                                </ul>
+                            </a>
+                        </li>
+                        <!-- <li>
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/singer-ladyGaga.jfif" alt="Lady Gaga"></li>
+                                    <li id="name-singer"><a href="#">Lady Gaga</a></li>
+                                    <li id="artist">Artista</li>
+                                </ul>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/singer-luanSantana.jfif" alt="Luan Santana"></li>
+                                    <li id="name-singer"><a href="#">Luan Santana</a></li>
+                                    <li id="artist">Artista</li>
+                                </ul>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/singer-luisaSonza.jfif" alt="Luísa Sonza"></li>
+                                    <li id="name-singer"><a href="#">Luísa Sonza</a></li>
+                                    <li id="artist">Artista</li>
+                                </ul>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/singer-pedroSampaio.jfif" alt="Pedro Sampaio"></li>
+                                    <li id="name-singer"><a href="#">Pedro Sampaio</a></li>
+                                    <li id="artist">Artista</li>
+                                </ul>
+                            </a>
+                        </li> -->
+                    </ul>
+                </div>
+        
+                <div class="songs-lists-container">
+                    <a href="#" class="title-lists">Singles e Álbuns que todo mundo gosta</a>
+                    <a href="#" class="show-all">Mostrar tudo</a>
+                    <ul id="ul-external">
+                        <li>
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/album-333-matue.jfif" alt="333"></li>
+                                    <li id="title-song"><a href="#">333</a></li>
+                                    <li id="singer"><a href="#">Matuê</a></li>
+                                </ul>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/album-bemVindoAoMeuMundo-wesleysafadao.jfif" alt="Bem Vindo ao Meu Mundo"></li>
+                                    <li id="title-song"><a href="#">Bem Vindo ao Meu Mundo</a></li>
+                                    <li id="singer"><a href="#">Wesley Safadão</a></li>
+                                </ul>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/album-churrasquinho3-menosEmais.jfif" alt="Churrasquinho 3"></li>
+                                    <li id="title-song"><a href="#">Churrasquinho 3</a></li>
+                                    <li id="singer"><a href="#">Menos é Mais</a></li>
+                                </ul>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/album-liberdaded-oruan.jfif" alt="Liberdade"></li>
+                                    <li id="title-song"><a href="#">Liberdade</a></li>
+                                    <li id="singer"><a href="#">Oruam</a></li>
+                                </ul>
+                            </a>
+                        </li>
+                        <!-- <li>
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/album-manifestoMusical-henriqueEJuliano.jfif" alt="Manifesto Musical 2"></li>
+                                    <li id="title-song"><a href="#">Manifesto Musical 2</a></li>
+                                    <li id="singer"><a href="#">Henrique e Juliano</a></li>
+                                </ul>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/album-mayhem-ladyGaga.jfif" alt="Mayhem"></li>
+                                    <li id="title-song"><a href="#">Mayhem</a></li>
+                                    <li id="singer"><a href="#">Lady Gaga</a></li>
+                                </ul>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/album-nadaComoUmDia-racionaisMcs.jfif" alt="Nada Como Um Dia Após o Outro Dia"></li>
+                                    <li id="title-song"><a href="#">Nada Como Um Dia Após o Outro Dia</a></li>
+                                    <li id="singer"><a href="#">Racionais Mcs</a></li>
+                                </ul>
+                            </a>
+                        </li>
+                        <li>
+                            <a href="#">
+                                <ul>
+                                    <li><img src="img/album-tubaroes-diogoEvictorHugo.jfif" alt="Tubarões"></li>
+                                    <li id="title-song"><a href="#">Tubarões</a></li>
+                                    <li id="singer"><a href="#">Diego e Victor Hugo</a></li>
+                                </ul>
+                            </a>
+                        </li> -->
+                    </ul>
+                </div>
+
+                <div id="info-container">
+                    <div id="info-lists-container">
+                        <ul id="info-list">
+                        <ul>
+                            <li id="small-title">Empresa</li>
+                            <li><a href="#">Sobre</a></li>
+                            <li><a href="#">Empregos</a></li>
+                            <li><a href="#">For the Record</a></li>
+                        </ul>
+                        <ul>
+                            <li id="small-title">Comunidades</li>
+                            <li><a href="#">Para Artistas</a></li>
+                            <li><a href="#">Desenvolvedores</a></li>
+                            <li><a href="#">Publicidade</a></li>
+                            <li><a href="#">Investidores</a></li>
+                            <li><a href="#">Fornecedores</a></li>
+                        </ul>
+                        <ul>
+                            <li id="small-title">Linkss úteis</li>
+                            <li><a href="#">Suporte</a></li>
+                            <li><a href="#">Aplicativo grátis</a></li>
+                            <li><a href="#">Popular por país</a></li>
+                            <li><a href="#">Importar sua músicas</a></li>
+                        </ul>
+                        <ul>
+                            <li id="small-title">Planos do Spotify</li>
+                            <li><a href="#">Premium Individual</a></li>
+                            <li><a href="#">Premium Duo</a></li>
+                            <li><a href="#">Premium Família</a></li>
+                            <li><a href="#">Premium Universitário</a></li>
+                            <li><a href="#">Spotify Free</a></li>
+                        </ul>
+                    </ul>
+                    </div>
+                    <div id="social-media-container">
+                        <ul>
+                            <li><a href="#"><i class="fa-brands fa-instagram"></i></a></li>
+                            <li><a href="#"><i class="fa-brands fa-twitter"></i></a></li>
+                            <li><a href="#"><i class="fa-brands fa-facebook"></i></a></li>
+                        </ul>
+                    </div>
+                   
+                </div>
+                <footer>
+                    <h4><i class="fa-regular fa-copyright"></i> 2026 Spotify AB</h4>
+                </footer>
+            </div>
+        </main>
+        <footer id="final-footer">
+            <a href="#">
+                <h5>Testar o premium de graça</h5>
+                <p>Inscreva-se para curtir música ilimitada e podcasts só com alguns anúncios. Não precisa de cartão de crédito.</p>
+                <button id="sign-up-btn" class="white-btn">Inscreva-se grátis</button>
+            </a>
+        </footer>
+    </div>
+</body>
+</html>

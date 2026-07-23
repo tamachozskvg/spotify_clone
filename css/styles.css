@@ -1,0 +1,485 @@
+* {
+    margin: 0;
+    padding: 0;
+    text-decoration: none;
+    font-family: "Work sans", sans-serif;
+    box-sizing: border-box;
+}
+
+nav{
+    padding: 0;
+    margin: 0;
+}
+
+ul {
+    list-style-type: none;
+}
+
+a {
+    font-weight: bolder;
+}
+
+#navbar {
+    display: flex;
+    background-color: #000;
+    height: 60px;
+    width: 100%;
+    text-align: center;
+    align-items: center;
+    position: fixed;
+    z-index: 4;
+}
+
+#logo-spotify {
+    height: 40px;
+    margin-left: 8px;
+    margin-right: 15px;
+    
+}
+
+#home-png {
+    height: 30px;
+    margin-right: 10px;
+
+}
+
+button, input {
+    text-decoration: none;
+    border: none;
+}
+
+#search-bar, button {
+    color: #b3b3b3;
+}
+
+#navbar a {
+    margin-left: 10px;
+    margin-right: 10px;
+    font-size: 0.9rem;
+    color: #b3b3b3;
+}
+
+#navigate:hover, 
+#search-btn:hover, 
+#navbar a:hover {
+    color: #fff;
+}
+
+#navbar  .white-btn{
+   position: absolute;
+   right: 5px;
+   top: 5px;
+}
+
+#search-btn, #search-input,
+#navigate {
+    background-color: #191919;
+}
+
+#search-bar {
+    background-color: #191919;
+    padding: 15px;
+    border-radius: 20px;
+    margin: 0 10px;
+    width: 20rem;
+    justify-content: space-around;
+    text-align:justify;
+}
+
+i  {
+    font-size: 1.2rem;
+
+}
+
+#navigate i {
+    position: absolute;
+    left: 430px;
+    top: 22px;
+}
+
+.white-btn {
+    background-color: #fff;
+    color: #000;
+    font-weight: bold;
+    font-size: 1rem;
+    padding: 15px 25px;
+    border-radius: 30px;
+    margin-right: 5px;
+    margin-top: 5px;
+}
+
+.white-btn:hover {
+    cursor: pointer;
+    font-size: 1.1rem;
+    transform: scale(1.05);
+}
+
+#plus {
+    font-size: 1rem;
+    font-weight: bold;
+}
+
+#space {
+    width: 100px;
+}
+
+#space i {
+    font-size: 35px;
+    color: #b3b3b3;
+}
+
+#search-btn i, 
+#navigate i,
+#create-btn i {
+    cursor: pointer;
+}
+
+/* Corpo principal */
+body {
+    background-color:#000 ;
+}
+
+main {
+    display: inline-flex;
+}
+
+/* container secundario */
+#explore-container {
+    padding: 10px;
+    margin-right:10px;
+    margin-left:5px;
+    background-color: #121212;
+    height: 43.5rem;
+    border-radius: 15px;
+    max-width: 28rem;
+    position: fixed;
+    top: 70px;
+}
+
+h3 {
+    color: #fff;
+    font-size: 1rem;
+    margin-bottom: 50px;
+    margin-top: 20px;
+    margin-left: 10px;
+}
+
+#create-btn {
+    background-color: #191919;
+    border-radius: 10px;
+    padding: 6px 10px;
+    position: absolute;
+    left: 20rem;
+    top: 20px;
+    opacity: 0.8;
+    color: #fff;
+    text-align: center;
+    justify-content: center;
+    font-weight: bold;  
+}
+
+#create-btn:hover {
+    opacity: 1;
+
+}
+
+#explore-container p {
+    color: #fff;
+}
+
+.explore-sub-container h4 {
+    color: #fff;
+    font-weight: bold;
+    margin: 10px 0;
+}
+
+.explore-sub-container p {
+    margin-bottom: 10px;
+}
+
+.explore-sub-container .white-btn {
+    font-size: 13px;
+    padding: 10px;
+    margin-top: 15px;
+}
+
+.explore-sub-container {
+    background-color: #191919;
+    margin: 20px auto;
+    border-radius: 10px;
+    padding: 20px;
+}
+
+#explore-container footer {
+   margin-top: 60px;
+}
+
+#explore-container footer ul {
+    display:flex;
+    flex-wrap: wrap;
+}
+
+#explore-container footer ul li {
+    padding: 5px ;
+    text-align: center;
+}
+
+#explore-container a {
+    font-size: 0.6rem;
+    font-weight:normal;
+    color: #b3b3b3;
+    
+}
+
+#footer-explore-btn {
+    padding: 10px;
+    border-radius: 50px;
+    background-color: #121212;
+    border: 0.1rem solid #fff;
+    margin-top: 30px;
+}
+
+#footer-explore-btn:hover{
+    transform: scale(1.1);
+    border: 0.2rem solid #fff;
+}
+
+#footer-explore-btn i {
+    font-size: 15px;
+}
+
+#footer-explore-container a:hover {
+    text-decoration:underline;
+}
+
+/* Conteudo principal */
+#content-container {
+    position: absolute;
+    left: 465px;
+    top: 60px;
+    z-index: 2;
+    margin: 10px 0;
+    background-color: #121212;
+    max-width: 810px;
+    padding: 20px 0;
+    border-radius: 15px;
+    max-height: 43.5rem; 
+    overflow-y: auto;
+}
+
+
+#ul-external {
+    display: flex;
+    padding-top: 20px;
+    padding-bottom: 30px;
+    overflow: hidden;
+}
+
+
+#ul-external li ul {
+    padding: 10px;
+    border-radius: 10px;
+    position: relative;
+}
+
+#ul-external li ul:hover {
+    background-color: #b3b3b32a;
+}
+
+.songs-lists-container, 
+.singers-list-container {
+    margin-bottom: 30px;
+}
+
+.title-lists {
+    font-size: 22px;
+    padding: 10px;
+}
+
+.show-all {
+    position: absolute;
+    right: 10px;
+}
+
+
+
+.songs-lists-container img {
+    height: 10rem;
+    width: 10rem;
+    margin: 10px 20px;
+    border-radius: 5px;
+}
+
+.singers-list-container img {
+    height: 10rem;
+    width: 10rem;
+    margin: 10px 20px;
+    border-radius: 50%;
+}
+
+#title-song,
+#singer,
+#name-singer,
+#artist {
+    text-align:left;
+    margin-left: 20px;
+}
+
+#title-song a,
+#name-singer a,
+.title-lists {
+    color: #fff;
+}
+
+#singer a,
+#artist,
+.show-all {
+    color: #b3b3b3;
+}
+
+#title-song,
+#name-singer {
+    font-weight: normal;
+    font-size: 18px;
+}
+
+.title-lists:hover,
+.show-all:hover,
+#title-song a:hover,
+#name-singer a:hover,
+#singer a:hover {
+    text-decoration:underline;
+}
+
+.play-btn button{
+    background-color: #1ed760;
+    padding: 15px;
+    border-radius: 50%;
+    color: #000;
+    cursor: pointer;
+    opacity: 0.9;
+}
+
+.play-btn {
+    width:fit-content;
+    position: absolute;
+    right: 40px;
+    bottom: 70px;
+}
+
+.none {
+    display: none;
+}
+
+.play-btn button:hover {
+    opacity: 1;
+    transform: scale(1.05);
+}
+
+
+#info-container {
+    color: #b3b3b3;
+    display: flex;
+    border-top: solid 0.5px #b3b3b342;
+    border-bottom: solid 0.5px #b3b3b342;
+    padding: 20px 0;
+    margin-bottom: 30px;
+}
+
+#info-container a {
+    color: #b3b3b3;
+}
+
+#info-lists-container #info-list {
+    display: flex;
+    flex-wrap: wrap;
+    padding: 15px;
+    font-size: 15px;
+}
+
+#info-list ul {
+    margin-right: 20px;
+    max-width: min-content;
+}
+
+#info-list ul li{
+    margin-bottom: 10px;
+    font-weight: normal;
+}
+
+#info-list ul li a{
+     font-weight: normal;
+}
+
+#info-list ul li a:hover {
+    text-decoration: underline;
+    color: #fff;
+}
+
+#small-title {
+    color: #fff;
+}
+
+#social-media-container ul {
+    display: flex;
+}
+
+#social-media-container ul li i {
+    padding: 10px;
+    margin: 10px;
+    background-color: #191919;
+    border-radius: 50%;
+    width:fit-content;
+    color: #fff;
+    opacity: 0.7;
+}
+
+#social-media-container ul li i:hover {
+    opacity: 1;
+}
+
+#content-container footer h4 {
+    font-size: 15px;
+    font-weight: normal;
+    margin-left: 30px;
+    margin-bottom: 10px;
+    color: #b3b3b3;
+    padding: 20px 10px;
+}
+
+#content-container footer h4 i {
+    font-size: 13px;
+}
+
+/* footer */
+#final-footer {
+    z-index: 3;
+    position: fixed;
+    bottom: 8px;
+    height: 75px;
+    background-color:#529de9;
+    width: 99%;
+    border-radius: 15px;
+    left: 6.323px;
+    padding: 15px;
+    background-image: linear-gradient(to right, #d63384 -50%, #9b59b6 80%, #29d9d9);
+}
+
+#final-footer h5, #final-footer p {
+    color: #fff;
+}
+
+#final-footer h5 {
+    margin-bottom: 10px;
+}
+
+#final-footer p {
+    font-weight: normal;
+}
+
+#sign-up-btn {
+    position: absolute;
+    right: 15px;
+    bottom: 13px;
+}
+
